@@ -1,0 +1,76 @@
+.advantages {
+    margin: rem(60) 0;
+
+    &__content {
+    }
+
+    &__header {
+        max-width: rem(800);
+        margin: 0 auto;
+    }
+
+    &__title {
+        font-family: var(--font-accent);
+        font-size: clamp(rem(40), 5vw, rem(48));
+        text-align: center;
+        margin-bottom: rem(15);
+        line-height: normal;
+    }
+
+    &__sub-title {
+        display: block;
+        font-size: rem(16);
+        text-align: center;
+        font-weight: 700;
+        color: var(--accent);
+    }
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(rem(300), 1fr));
+        gap: rem(20);
+        margin: rem(40) 0;
+    }
+
+    &__card-item {
+        
+    }
+}
+.card-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    &__icon {
+        margin-bottom: rem(5);
+
+        svg {
+            width: rem(48);
+            height: rem(48);
+            fill: var(--accent);
+        }
+    }
+
+    &__title {
+        font-size: rem(18);
+        font-weight: 700;
+        margin-bottom: rem(30);
+        position: relative;
+
+        &::before {
+            content: '';
+            position: absolute;
+            bottom: rem(-15);
+            left: 50%;
+            transform: translateX(-50%);
+            height: rem(2);
+            width: rem(80);
+            background-color: var(--accent);
+        }
+    }
+
+    &__description {
+        text-align: center;
+    }
+}

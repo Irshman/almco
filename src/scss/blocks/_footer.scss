@@ -1,0 +1,8 @@
+.footer {
+    background-color: var(--accent);
+
+    &__content {
+        display: flex;
+        justify-content: center;
+    }
+}
